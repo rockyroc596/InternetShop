@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# Visual Studio Code
+.vscode/
+
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# System files
+.DS_Store
+Thumbs.db
